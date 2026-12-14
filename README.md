@@ -1,4 +1,4 @@
-# Fiche source
+# <img src="icons/z-128.png" width="48" height="48" alt="Z — Souffle du vent"> Fiche source
 
 **Version 0.1.0 · Manifest V3 · Chrome et Firefox**
 
@@ -13,15 +13,18 @@ L’unique permission `activeTab` donne temporairement accès au titre et à l�
 1. Ouvrez [le dépôt GitHub](https://github.com/ziemelitis/codex-extention).
 2. Cliquez sur **Code → Download ZIP**.
 3. Décompressez l’archive avec **Extraire tout** sous Windows ou un double-clic sous macOS.
-4. Ouvrez le dossier `codex-extention-main` et repérez les fichiers `manifest.json`, `popup.html`, `popup.js` et `README.md`. Conservez ce dossier pendant l’utilisation.
+4. Ouvrez le dossier décompressé dans l’Explorateur de fichiers ou le Finder. Si un autre dossier `codex-extention-main` se trouve à l’intérieur, ouvrez-le aussi.
+5. Vérifiez que vous voyez **le dossier `icons` et le fichier `manifest.json` côte à côte**, avec `popup.html`, `popup.js` et `README.md`. Conservez cet ensemble pendant l’utilisation.
 
 ## Google Chrome
 
 1. Saisissez `chrome://extensions` dans la barre d’adresse.
 2. Activez le **Mode développeur**.
 3. Cliquez sur **Charger l’extension non empaquetée**.
-4. Sélectionnez le **dossier** qui contient directement `manifest.json`.
-5. Ouvrez une page web, puis cliquez sur le bouton des extensions et choisissez **Fiche source**. Vous pouvez aussi épingler l’extension.
+4. Sélectionnez le **dossier** qui contient directement `manifest.json` et `icons`. Chrome peut masquer les fichiers dans cette fenêtre. Si vous voyez `icons`, restez à ce niveau et cliquez sur **Sélectionner un dossier**.
+5. Ouvrez une page web, puis cliquez sur le bouton des extensions et choisissez **Fiche source**. Cliquez sur l’épingle à côté de son nom pour garder le **Z blanc au souffle turquoise** dans la barre d’outils.
+
+Pour mettre à jour une copie déjà chargée, remplacez les fichiers dans le dossier d’origine, ajoutez le dossier `icons`, puis cliquez sur **Recharger** (flèche circulaire) dans la fiche de l’extension sur `chrome://extensions`.
 
 Pour la retirer, ouvrez `chrome://extensions`, repérez **Fiche source**, cliquez sur **Supprimer** et confirmez.
 
