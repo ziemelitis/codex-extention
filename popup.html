@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fiche source</title>
+
+  <style>
+    * { box-sizing: border-box; }
+
+    body {
+      width: 340px;
+      margin: 0;
+      padding: 18px;
+      font-family: system-ui, sans-serif;
+      font-size: 14px;
+      line-height: 1.5;
+      color: #1e293b;
+      background-color: #ffffff;
+    }
+
+    h1 {
+      margin: 0 0 16px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid #e2e8f0;
+      font-size: 19px;
+      color: #183153;
+    }
+
+    dl { margin: 0; }
+
+    dt {
+      margin-top: 12px;
+      font-weight: 600;
+      color: #475569;
+    }
+
+    dd {
+      margin: 4px 0 0;
+      overflow-wrap: anywhere;
+    }
+
+    #domaine { color: #1d4ed8; }
+
+    #message {
+      margin: 14px 0 0;
+      padding: 10px;
+      border-radius: 6px;
+      background-color: #f1f5f9;
+      color: #334155;
+    }
+  </style>
+
+  <script src="popup.js" defer></script>
+</head>
+
+<body>
+  <main>
+    <h1>Fiche source</h1>
+
+    <dl>
+      <dt>Titre</dt>
+      <dd id="titre" dir="auto">—</dd>
+
+      <dt>Domaine</dt>
+      <dd id="domaine" dir="auto">—</dd>
+    </dl>
+
+    <p id="message" role="status" hidden></p>
+  </main>
+</body>
+</html>
