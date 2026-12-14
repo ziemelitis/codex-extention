@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fiche source</title>
+  <link rel="stylesheet" href="fiche.css">
+  <script type="module" src="panneau.js"></script>
+</head>
+<body>
+  <main>
+    <header>
+      <h1><img src="icons/z-128.png" width="32" height="32" alt="">Fiche source</h1>
+      <span id="etat" hidden>Suivi actif</span>
+    </header>
+
+    <section id="invitation" hidden>
+      <h2>Suivre l’onglet actif</h2>
+      <p>Gardez le titre et le domaine à jour quand vous changez de page ou d’onglet.</p>
+      <p>Le navigateur vous demandera l’accès aux titres et adresses des onglets. La fiche utilise seulement l’onglet actif de cette fenêtre.</p>
+      <button id="activer">Activer le suivi</button>
+      <p class="note">La liste s’efface si le panneau est fermé ou masqué. L’autorisation reste accordée jusqu’à son retrait.</p>
+    </section>
+
+    <section id="suivi" hidden>
+      <div aria-live="polite" aria-atomic="true">
+        <dl class="fiche">
+          <dt>Titre</dt>
+          <dd id="titre" dir="auto">—</dd>
+          <dt>Domaine</dt>
+          <dd id="domaine" dir="auto">—</dd>
+        </dl>
+        <p id="message" hidden></p>
+      </div>
+      <div class="ligne">
+        <h2>Sites précédents</h2>
+        <button id="effacer" class="texte" disabled>Effacer</button>
+      </div>
+      <ol id="sites" aria-label="Domaines précédents, du plus récent au plus ancien"></ol>
+      <p id="vide">Les sites que vous quittez apparaîtront ici.</p>
+      <p class="note">Les 10 derniers domaines distincts de cette fenêtre. La liste s’efface si le panneau est fermé ou masqué.</p>
+      <footer>
+        <button id="arreter" class="secondaire">Arrêter le suivi</button>
+        <p class="note">Retire l’autorisation et efface les listes dans toutes les fenêtres.</p>
+      </footer>
+    </section>
+    <p id="erreur" role="status" hidden></p>
+  </main>
+</body>
+</html>

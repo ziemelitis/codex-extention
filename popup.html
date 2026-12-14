@@ -4,75 +4,27 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Fiche source</title>
-
-  <style>
-    * { box-sizing: border-box; }
-
-    body {
-      width: 340px;
-      margin: 0;
-      padding: 18px;
-      font-family: system-ui, sans-serif;
-      font-size: 14px;
-      line-height: 1.5;
-      color: #1e293b;
-      background-color: #ffffff;
-    }
-
-    h1 {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      margin: 0 0 16px;
-      padding-bottom: 10px;
-      border-bottom: 1px solid #e2e8f0;
-      font-size: 19px;
-      color: #183153;
-    }
-
-    dl { margin: 0; }
-
-    dt {
-      margin-top: 12px;
-      font-weight: 600;
-      color: #475569;
-    }
-
-    dd {
-      margin: 4px 0 0;
-      overflow-wrap: anywhere;
-    }
-
-    #domaine { color: #1d4ed8; }
-
-    #message {
-      margin: 14px 0 0;
-      padding: 10px;
-      border-radius: 6px;
-      background-color: #f1f5f9;
-      color: #334155;
-    }
-  </style>
-
-  <script src="popup.js" defer></script>
+  <link rel="stylesheet" href="fiche.css">
+  <script type="module" src="popup.js"></script>
 </head>
-
-<body>
+<body class="popup">
   <main>
-    <h1>
-      <img src="icons/z-32.png" srcset="icons/z-48.png 1.5x, icons/z-128.png 4x" width="32" height="32" alt="">
-      Fiche source
-    </h1>
-
-    <dl>
+    <h1><img src="icons/z-128.png" width="32" height="32" alt="">Fiche source</h1>
+    <dl class="fiche">
       <dt>Titre</dt>
       <dd id="titre" dir="auto">—</dd>
-
       <dt>Domaine</dt>
       <dd id="domaine" dir="auto">—</dd>
     </dl>
-
     <p id="message" role="status" hidden></p>
+    <button id="ouvrir" disabled>
+      <svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+        <rect x="1.5" y="3" width="17" height="14" rx="2.5"/>
+        <path d="M12 3v14"/>
+      </svg>
+      Ouvrir le panneau
+    </button>
+    <p class="note" id="aide">La fiche reste visible quand vous changez d’onglet.</p>
   </main>
 </body>
 </html>

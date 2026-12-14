@@ -1,10 +1,11 @@
 {
   "manifest_version": 3,
   "name": "Fiche source",
-  "version": "0.1.0",
-  "description": "Affiche le titre et le domaine de la page web active.",
+  "version": "0.2.0",
+  "description": "Consultez le titre et le domaine de la page active et retrouvez les sites précédents dans un panneau latéral.",
   "permissions": [
-    "activeTab"
+    "activeTab",
+    "sidePanel"
   ],
   "icons": {
     "16": "icons/z-16.png",
@@ -21,5 +22,22 @@
       "48": "icons/z-48.png",
       "128": "icons/z-128.png"
     }
+  },
+  "optional_permissions": [
+    "tabs"
+  ],
+  "side_panel": {
+    "default_path": "panneau.html"
+  },
+  "sidebar_action": {
+    "default_title": "Fiche source",
+    "default_icon": {
+      "16": "icons/z-16.png",
+      "32": "icons/z-32.png",
+      "48": "icons/z-48.png",
+      "128": "icons/z-128.png"
+    },
+    "default_panel": "panneau.html",
+    "open_at_install": false
   }
 }
