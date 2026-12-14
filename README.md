@@ -26,9 +26,9 @@ Le navigateur conserve l’autorisation `tabs` jusqu’à son retrait. Aucun scr
 
 ## Télécharger et décompresser le ZIP
 
-1. [Téléchargez la dernière version](https://github.com/ziemelitis/codex-extention/archive/refs/heads/main.zip) ou utilisez **Code → Download ZIP** sur GitHub.
+1. [Téléchargez la dernière version](https://api.github.com/repositories/1496757291/zipball/main) ou utilisez **Code → Download ZIP** sur GitHub.
 2. Choisissez **Extraire tout** sous Windows ou double-cliquez sur l’archive sous macOS.
-3. Ouvrez le dossier décompressé. Si vous voyez un autre dossier `codex-extention-main`, ouvrez-le aussi.
+3. Ouvrez le dossier décompressé. Si vous ne voyez qu’un seul dossier à l’intérieur, ouvrez-le aussi.
 4. Repérez le dossier qui contient **à la fois `manifest.json` et le dossier `icons`**, ainsi que les fichiers `popup.html`, `popup.js`, `panneau.html`, `panneau.js`, `fiche.css` et `fiche.js`. Conservez l’ensemble pendant l’utilisation.
 
 ## Google Chrome
